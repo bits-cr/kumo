@@ -116,7 +116,7 @@ require (
 	github.com/hashicorp/terraform-json v0.27.2 // indirect
 	github.com/jmespath/go-jmespath v0.4.0 // indirect
 	github.com/zclconf/go-cty v1.18.1 // indirect
-	golang.org/x/text v0.31.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
 
 replace github.com/sivchari/kumo => ../
